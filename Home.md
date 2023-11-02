@@ -27,5 +27,8 @@ sudo apt install pkg-config
 
 Falls die Meldung ```ERROR: glib-2.48 gthread-2.0 is required to compile QEMU``` erscheint:
 ```console
+sudo apt update
 sudo apt install libglib2.0-dev
+sudo apt install libpixman-1-dev
 ```
+
