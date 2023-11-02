@@ -16,19 +16,27 @@ $ cd qemu-build
 ```console
 $ ../qemu-portux/configure --target-list=arm-softmmu --disable-werror
 ```
+### 4. Kompilieren
 
+```console
+$ make
+```
+oder multithreaded (schneller)
+```console
+$ make -j$(nproc)
+```
 
 ## Mögliche Fehler
 Falls die Meldung ```ERROR: pkg-config binary 'pkg-config' not found``` erscheint:
 ```console
-sudo apt update
-sudo apt install pkg-config
+$ sudo apt update
+$ sudo apt install pkg-config
 ```
 
 Falls die Meldung ```ERROR: glib-2.48 gthread-2.0 is required to compile QEMU``` erscheint:
 ```console
-sudo apt update
-sudo apt install libglib2.0-dev
-sudo apt install libpixman-1-dev
+$ sudo apt update
+$ sudo apt install libglib2.0-dev
+$ sudo apt install libpixman-1-dev
 ```
 
