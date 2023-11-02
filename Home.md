@@ -40,3 +40,8 @@ $ sudo apt install libglib2.0-dev
 $ sudo apt install libpixman-1-dev
 ```
 
+# Sonstige Bibliotheken
+```
+sudo apt install gcc-arm-none-eabi
+```
+
